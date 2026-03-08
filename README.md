@@ -1,8 +1,10 @@
-# Welcome to your Expo app 👋
+# 📱 Micro CRM Mobile
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Saha çalışanları, freelancer satış temsilcileri ve KOBİ sahipleri için mobil odaklı SaaS CRM. Kartvizit AI tarama, müşteri yönetimi, kanban pipeline ve randevu hatırlatmaları.
 
-## Get started
+**Tech:** Expo (React Native), Firebase (Auth + Firestore), Redux Toolkit, React Native Paper, Gemini AI.
+
+## Kurulum
 
 1. Install dependencies
 
@@ -42,9 +44,8 @@ To learn more about developing your project with Expo, look at the following res
 - [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
 - [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
 
-## Join the community
+## Dokümantasyon
 
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- `API_KURULUMU.md` — Firebase ve Gemini API kurulumu
+- `docs/TEKNIK_TASARIM_ORIJINAL.md` — Teknik tasarım
+- `docs/TEKNIK_TASARIM_VE_DURUM.md` — Kod–tasarım uyum durumu
